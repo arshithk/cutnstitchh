@@ -8,7 +8,7 @@ import { ArrowRight, ChevronLeft, ChevronRight, Sparkles } from "lucide-react";
 import { useHeroModel, HERO_PRODUCT_MODELS } from "@/context/HeroModelContext";
 import TextileSimulation from "./TextileSimulation";
 
-export default function Hero() {
+export default function Hero({ compactTop = false }: { compactTop?: boolean }) {
   const heroModelCtx = useHeroModel();
   const [isMobile, setIsMobile] = useState(false);
   const [isPaused, setIsPaused] = useState(false);
@@ -47,8 +47,16 @@ export default function Hero() {
       id="top"
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
-      style={isMobile ? { paddingTop: "calc(var(--header-height, 0px) + 0.75rem)" } : undefined}
-      className="relative overflow-hidden bg-transparent pt-[5rem] pb-8 sm:pt-[5.5rem] sm:pb-12 md:pt-[6rem] lg:min-h-[82vh] lg:pt-[5.5rem] lg:pb-16 flex flex-col justify-center"
+      style={
+        isMobile && !compactTop
+          ? { paddingTop: "calc(var(--header-height, 0px) + 0.75rem)" }
+          : undefined
+      }
+      className={`relative overflow-hidden bg-transparent pb-8 sm:pb-12 lg:min-h-[74vh] lg:pb-14 flex flex-col justify-center ${
+        compactTop
+          ? "pt-2 sm:pt-3 md:pt-4 lg:pt-4"
+          : "pt-[5rem] sm:pt-[5.5rem] md:pt-[6rem] lg:pt-[5.5rem]"
+      }`}
     >
       <TextileSimulation />
 

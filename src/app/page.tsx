@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Header from "@/components/Header";
+import ChristmasOfferBanner from "@/components/ChristmasOfferBanner";
 import Hero from "@/components/Hero";
 import StatisticsSection from "@/components/StatisticsSection";
 import About from "@/components/About";
@@ -128,7 +129,8 @@ export default function Home() {
       <Header />
 
       <main>
-        <Hero />
+        <ChristmasOfferBanner />
+        <Hero compactTop />
         <StatisticsSection />
         <About />
         <IndustriesServed />
