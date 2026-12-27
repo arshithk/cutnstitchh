@@ -15,7 +15,7 @@ export default function PricingTable({ pricing, show3XLSurcharge = true }: Prici
         {pricing.map((tier) => (
           <div key={`${tier.min}-${tier.max ?? "max"}`} className="flex items-center justify-between px-6 py-4 transition duration-200 hover:bg-white/10">
             <span className="text-sm text-foreground/90">
-              {tier.max ? `${tier.min}–${tier.max} Pieces` : `${tier.min}+ Pieces`}
+              {tier.max ? `${tier.min}–${tier.max} Pieces` : tier.min === 501 ? ">500 Pieces" : `${tier.min}+ Pieces`}
             </span>
             <span className="text-sm font-semibold text-[#d4af37]">₹{tier.price} / Piece</span>
           </div>
