@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Header from "@/components/Header";
+import FestiveIntroTheme from "@/components/FestiveIntroTheme";
 import ChristmasOfferBanner from "@/components/ChristmasOfferBanner";
 import Hero from "@/components/Hero";
 import MoqHighlight from "@/components/MoqHighlight";
@@ -127,6 +128,7 @@ export default function Home() {
           __html: JSON.stringify(faqSchema),
         }}
       />
+      <FestiveIntroTheme />
       <Header />
 
       <main>
