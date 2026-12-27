@@ -52,7 +52,7 @@ export default function StatisticsSection() {
           <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl lg:text-5xl">
             Why Leading Brands Choose{' '}
             <span className="inline-flex items-center gap-3 whitespace-nowrap text-[1.2rem] font-extrabold uppercase tracking-[0.34em] leading-none sm:text-[1.4rem]">
-              <span className="text-white">CUT</span>
+              <span className="text-[#d4af37]">CUT</span>
               <span className="text-white">N</span>
               <span className="text-[#d4af37]">STITCH</span>
               <span className="rounded-full border border-accent-custom/30 bg-accent-custom/20 px-2 py-1 text-[0.65rem] font-semibold uppercase tracking-[0.44em] text-accent-custom">

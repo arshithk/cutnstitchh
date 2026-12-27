@@ -24,7 +24,7 @@ function BrandWordmark() {
   return (
     <div className="inline-grid items-center gap-0 text-center">
       <span className="inline-block w-full text-[1.15rem] font-extrabold uppercase tracking-[0.34em] text-[#d4af37] leading-none sm:text-[1.35rem]">
-        CUT N STITCH
+        CUT <span className="text-white">N</span> STITCH
       </span>
       <span className="inline-block w-full text-[0.75rem] font-semibold lowercase tracking-[0.42em] text-white/80 leading-none sm:text-[0.85rem]">
         apparel.com

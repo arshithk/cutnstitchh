@@ -27,8 +27,8 @@ export default function WhyChooseUs() {
     },
     {
       icon: <Layers className="text-accent-custom" size={24} />,
-      title: "Low MOQ",
-      desc: "Flexible production quantities starting at just 100 pcs per style/color, supporting emerging fashion labels.",
+      title: "No MOQ (Ready Stock)",
+      desc: "Zero MOQ on ready stock items with any range of customization & branding. For non-stock custom orders, MOQ is 100 pcs per style/color.",
     },
     {
       icon: <Factory className="text-accent-custom" size={24} />,

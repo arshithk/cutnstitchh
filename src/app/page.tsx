@@ -2,6 +2,7 @@ import Image from "next/image";
 import Header from "@/components/Header";
 import ChristmasOfferBanner from "@/components/ChristmasOfferBanner";
 import Hero from "@/components/Hero";
+import MoqHighlight from "@/components/MoqHighlight";
 import StatisticsSection from "@/components/StatisticsSection";
 import About from "@/components/About";
 import IndustriesServed from "@/components/IndustriesServed";
@@ -52,14 +53,14 @@ const faqSchema = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   mainEntity: [
-    {
-      "@type": "Question",
-      name: "What is your Minimum Order Quantity (MOQ)?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Our standard Minimum Order Quantity (MOQ) is 100 pieces per style/color. For sports jerseys or custom cut-and-sew activewear, the MOQ is 150 pieces. This helps startups launch collections without heavy upfront inventory liabilities.",
+      {
+        "@type": "Question",
+        name: "What is your Minimum Order Quantity (MOQ)?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "For ready stock items, there is NO MOQ — you can order any quantity as per our live stock, with any range of customization and branding (printing, embroidery, custom labels). For items without ready stock (made-to-order / custom production), the MOQ is 100 pieces per style/color (150 pieces for sports jerseys or custom cut-and-sew activewear). Please check our Live Stock page first for immediate no-MOQ availability.",
+        },
       },
-    },
     {
       "@type": "Question",
       name: "What is the typical production lead time?",
@@ -131,6 +132,7 @@ export default function Home() {
       <main>
         <ChristmasOfferBanner />
         <Hero compactTop />
+        <MoqHighlight />
         <StatisticsSection />
         <About />
         <IndustriesServed />

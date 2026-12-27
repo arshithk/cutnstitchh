@@ -15,7 +15,7 @@ export default function FAQ() {
   const faqs: FAQItem[] = [
     {
       question: "What is your Minimum Order Quantity (MOQ)?",
-      answer: "Our standard Minimum Order Quantity (MOQ) is 100 pieces per style/color. For sports jerseys or custom cut-and-sew activewear, the MOQ is 150 pieces. This helps startups launch collections without heavy upfront inventory liabilities.",
+      answer: "For ready stock items, there is NO MOQ — you can order any quantity available in our live stock, with any range of customization and branding (printing, embroidery, custom labels). For items without ready stock (made-to-order / custom production), the MOQ is 100 pieces per style/color (150 pieces for sports jerseys or custom cut-and-sew activewear). Please check our Live Stock page first to see ready-to-customize inventory.",
     },
     {
       question: "What is the typical production lead time?",

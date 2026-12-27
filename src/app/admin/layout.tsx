@@ -46,7 +46,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
         <div className="p-6 border-b border-neutral-800/80">
           <Link href="/admin" className="flex items-center gap-2">
             <span className="font-sans font-black text-xl tracking-tighter uppercase text-white">
-              Cut n <span className="text-[#D4AF37]">Stitch</span>
+              <span className="text-[#D4AF37]">Cut</span> n <span className="text-[#D4AF37]">Stitch</span>
             </span>
             <span className="text-[9px] uppercase font-bold tracking-widest bg-white/10 text-white px-1.5 py-0.5 rounded border border-white/20">
               Admin
@@ -95,7 +95,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
         <header className="flex items-center justify-between border-b border-neutral-800 bg-[#111] p-4 md:hidden">
           <Link href="/admin" className="flex items-center gap-2">
             <span className="font-black text-lg tracking-tighter uppercase text-white">
-              Cut n <span className="text-[#D4AF37]">Stitch</span>
+              <span className="text-[#D4AF37]">Cut</span> n <span className="text-[#D4AF37]">Stitch</span>
             </span>
             <span className="text-[9px] uppercase font-bold tracking-widest bg-white/10 text-white px-1.5 py-0.5 rounded border border-white/20">
               Admin

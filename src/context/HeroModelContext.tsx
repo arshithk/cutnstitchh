@@ -33,7 +33,7 @@ export const HERO_PRODUCT_MODELS: HeroProductModel[] = [
     tagline: "Retail Grade • 180 GSM Bio-Washed Cotton",
     href: "/products/regular-fit",
     accentColor: "#d4af37",
-    features: ["180 GSM", "Bio-Washed", "Low MOQ 100", "Custom Labels"],
+    features: ["180 GSM", "Bio-Washed", "No MOQ (In Stock)", "Custom Branding"],
   },
   {
     id: "polo",
